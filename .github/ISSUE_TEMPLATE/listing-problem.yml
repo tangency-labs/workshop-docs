@@ -1,0 +1,36 @@
+name: Listing problem
+description: A listing won't publish, a picture doesn't show, or a refresh does nothing.
+labels: ["listing"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Before you file, check [docs/manifest.md](https://github.com/tangency-labs/workshop-docs/blob/main/docs/manifest.md) (see "Common errors") and run **Check repository** on the [Publish page](https://workshop.solidcraft.io/publish). It often names the fix.
+  - type: input
+    id: item
+    attributes:
+      label: Item address
+      description: The item page, for example https://workshop.solidcraft.io/plugin/you/your-plugin. Leave empty if it never listed.
+  - type: input
+    id: repo
+    attributes:
+      label: Repository and tag
+      description: For GitHub listings, for example you/your-plugin at v1.2.0.
+  - type: textarea
+    id: message
+    attributes:
+      label: What the site said
+      description: The exact message, word for word, and which button you pressed (List, Check repository, Refresh from GitHub, Upload cover).
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What you expected and what you saw
+    validations:
+      required: true
+  - type: textarea
+    id: manifest
+    attributes:
+      label: solidcraft-workshop.json at that tag
+      render: json

@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Report content that breaks the rules
+    url: https://workshop.solidcraft.io/content-rules
+    about: Use the Report button on the item page.
+  - name: SolidCraft app problems
+    url: https://tickets.solidcraft.io
+    about: Bugs in SolidCraft itself, including installing or running a plugin.
